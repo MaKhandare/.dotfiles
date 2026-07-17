@@ -1,7 +1,7 @@
 [options]
 focus_follows_mouse = true
 mouse_follows_focus = true
-animation_speed = 10
+animation_speed = 15
 
 [swipe.gesture]
 direction = "Reversed"
@@ -19,3 +19,8 @@ window_swap_west = "alt + shift - h"
 window_swap_east = "alt + shift - l"
 
 quit = "ctrl + alt - q"
+
+[windows.mant]
+title = "mant"
+floating = true
+
