@@ -2,7 +2,11 @@
 focus_follows_mouse = true
 mouse_follows_focus = true
 
+[swipe]
+deceleration = 10.0
+
 [swipe.gesture]
+fingers_count = 3
 direction = "Reversed"
 
 [bindings]
