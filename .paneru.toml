@@ -21,6 +21,7 @@ window_manage = "alt + cmd - t"
 window_swap_west = "alt + shift - h"
 window_swap_east = "alt + shift - l"
 
+restart = "alt + shift - r"
 quit = "ctrl + alt - q"
 
 [windows.mant]
