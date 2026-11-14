@@ -120,6 +120,13 @@ vim.pack.add({
 
     -- auto pair
     { src = "https://github.com/windwp/nvim-autopairs" },
+
+    { src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "main" },
+})
+
+vim.api.nvim_create_autocmd("FileType", {
+    pattern = { "elixir", "heex", "eelixir" },
+    callback = function() vim.treesitter.start() end,
 })
 
 require("kanagawa").setup({
