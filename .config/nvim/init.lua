@@ -211,7 +211,8 @@ vim.lsp.enable({
     "terraformls",
     "expert",
     "gopls",
-    "emmet_language_server"
+    "emmet_language_server",
+    "ocamllsp"
 })
 
 vim.lsp.config("terraformls", {})
